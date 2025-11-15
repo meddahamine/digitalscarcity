@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DigitalScarcity (DSC) - La Rareté Numérique Programmable</title>
+    <style>
+        /* Reset et styles de base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #fff;
+        }
+
+        /* Header */
+        header {
+            background-color: #fff;
+            border-bottom: 1px solid #e6e6e6;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 70px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #000;
+        }
+
+        .logo span {
+            color: #4d4d4d;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 30px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #666;
+        }
+
+        /* Sections principales */
+        section {
+            padding: 100px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 150px 20px 100px;
+            background: linear-gradient(135deg, #f8f8f8 0%, #ffffff 100%);
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            color: #000;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            color: #666;
+            max-width: 600px;
+            margin: 0 auto 30px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 15px 30px;
+            background-color: #000;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        .cta-button:hover {
+            background-color: #333;
+        }
+
+        /* Stats Section */
+        .stats {
+            background-color: #f8f8f8;
+            text-align: center;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .stat-card {
+            background: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .stat-card h3 {
+            font-size: 2.5rem;
+            color: #000;
+            margin-bottom: 10px;
+        }
+
+        /* Features Section */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .feature-card {
+            text-align: center;
+            padding: 30px;
+        }
+
+        .feature-card h3 {
+            margin: 20px 0 10px;
+            color: #000;
+        }
+
+        /* Technical Specs */
+        .specs {
+            background-color: #f8f8f8;
+        }
+
+        .specs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .spec-card {
+            background: #fff;
+            padding: 25px;
+            border-radius: 8px;
+            border-left: 4px solid #000;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #000;
+            color: #fff;
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .footer-links a {
+            color: #fff;
+            text-decoration: none;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-container {
+                flex-direction: column;
+                height: auto;
+                padding: 20px;
+            }
+
+            nav ul {
+                margin-top: 20px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            nav ul li {
+                margin: 5px 15px;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .footer-links {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="nav-container">
+            <div class="logo">Digital<span>Scarcity</span></div>
+            <nav>
+                <ul>
+                    <li><a href="#about">À propos</a></li>
+                    <li><a href="#features">Caractéristiques</a></li>
+                    <li><a href="#technical">Technique</a></li>
+                    <li><a href="#resources">Ressources</a></li>
+                    <li><a href="#community">Communauté</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>DigitalScarcity (DSC)</h1>
+        <p>La rareté numérique programmable. Héritage de Bitcoin.</p>
+        <p>Une réserve de valeur décentralisée construite sur le réseau Bitcoin</p>
+        <a href="#technical" class="cta-button">Explorer la Technologie</a>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <h2>Chiffres Clés</h2>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h3>21,000,000</h3>
+                <p>Offre Totale Immutable</p>
+            </div>
+            <div class="stat-card">
+                <h3>8</h3>
+                <p>Décimales (Comme Satoshi)</p>
+            </div>
+            <div class="stat-card">
+                <h3>100%</h3>
+                <p>Prémine - Lancement Équitable</p>
+            </div>
+            <div class="stat-card">
+                <h3>BRC-20</h3>
+                <p>Standard sur Bitcoin</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>Qu'est-ce que DigitalScarcity ?</h2>
+        <p>DigitalScarcity est un protocole monétaire décentralisé construit sur le réseau Bitcoin. 
+           Notre mission est d'incarner le principe fondamental de rareté numérique dans un actif simple, 
+           vérifiable et complémentaire à Bitcoin.</p>
+        
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>💎 Rareté Absolue</h3>
+                <p>21 millions de DSC, pas un de plus. L'offre est fixée pour l'éternité.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🔐 Sécurité Bitcoin</h3>
+                <p>Protégé par la puissance de hachage du réseau Bitcoin, le plus sécurisé au monde.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🌍 Décentralisé</h3>
+                <p>Aucun contrôle central, aucune autorité, purement pair-à-pair.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Specs -->
+    <section id="technical" class="specs">
+        <h2>Spécifications Techniques</h2>
+        <div class="specs-grid">
+            <div class="spec-card">
+                <h3>Protocole</h3>
+                <p>BRC-20 Standard sur Bitcoin Mainnet</p>
+            </div>
+            <div class="spec-card">
+                <h3>Symbole</h3>
+                <p>DSC</p>
+            </div>
+            <div class="spec-card">
+                <h3>Offre Totale</h3>
+                <p>21,000,000 DSC</p>
+            </div>
+            <div class="spec-card">
+                <h3>Décimales</h3>
+                <p>8 (comme le Satoshi)</p>
+            </div>
+            <div class="spec-card">
+                <h3>Distribution</h3>
+                <p>Fair Launch - Pas de Prémine</p>
+            </div>
+            <div class="spec-card">
+                <h3>Statut</h3>
+                <p>Actif sur le réseau Bitcoin</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources -->
+    <section id="resources">
+        <h2>Ressources</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>📖 Livre Blanc</h3>
+                <p>Comprenez la vision complète et les spécifications techniques.</p>
+                <a href="#" class="cta-button">Télécharger PDF</a>
+            </div>
+            <div class="feature-card">
+                <h3>🔍 Explorateur</h3>
+                <p>Suivez les transactions et vérifiez l'offre totale en temps réel.</p>
+                <a href="#" class="cta-button">Explorer la Blockchain</a>
+            </div>
+            <div class="feature-card">
+                <h3>💻 GitHub</h3>
+                <p>Code source, documentation technique et contributions.</p>
+                <a href="#" class="cta-button">Voir le Code</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community -->
+    <section id="community">
+        <h2>Rejoignez la Communauté</h2>
+        <p>DigitalScarcity est un projet communautaire. Rejoignez-nous pour participer à la discussion.</p>
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>🐦 Twitter</h3>
+                <p>Suivez les dernières annonces et actualités.</p>
+            </div>
+            <div class="feature-card">
+                <h3>💬 Telegram</h3>
+                <p>Discutez avec la communauté et l'équipe.</p>
+            </div>
+            <div class="feature-card">
+                <h3>📚 Wiki</h3>
+                <p>Documentation complète et guides.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-links">
+            <a href="#about">À propos</a>
+            <a href="#technical">Technique</a>
+            <a href="#resources">Ressources</a>
+            <a href="#community">Communauté</a>
+            <a href="#">Mentions Légales</a>
+        </div>
+        <p>&copy; 2024 DigitalScarcity (DSC). Un projet open-source dédié à la rareté numérique.</p>
+        <p><em>"La rareté crée la valeur. La décentralisation préserve la liberté."</em></p>
+    </footer>
+
+    <script>
+        // Smooth scroll pour les liens d'ancrage
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Header fixe avec fond au scroll
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.backgroundColor = 'rgba(255, 255, 255, 0.95)';
+                header.style.backdropFilter = 'blur(10px)';
+            } else {
+                header.style.backgroundColor = '#fff';
+                header.style.backdropFilter = 'none';
+            }
+        });
+
+        // Animation des statistiques
+        function animateStats() {
+            const stats = document.querySelectorAll('.stat-card h3');
+            stats.forEach(stat => {
+                const target = parseInt(stat.textContent.replace(/,/g, ''));
+                if (!isNaN(target)) {
+                    let current = 0;
+                    const increment = target / 100;
+                    const timer = setInterval(() => {
+                        current += increment;
+                        if (current >= target) {
+                            current = target;
+                            clearInterval(timer);
+                        }
+                        stat.textContent = Math.floor(current).toLocaleString();
+                    }, 20);
+                }
+            });
+        }
+
+        // Observer pour l'animation des stats
+        const statsObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateStats();
+                    statsObserver.unobserve(entry.target);
+                }
+            });
+        });
+
+        const statsSection = document.querySelector('.stats');
+        if (statsSection) {
+            statsObserver.observe(statsSection);
+        }
+    </script>
+</body>
+</html>
